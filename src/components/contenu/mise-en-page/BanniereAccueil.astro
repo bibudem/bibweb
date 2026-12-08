@@ -61,11 +61,16 @@ interface Props {
 const { title, titreSite, portraits, imageName, alt = '', cadrage, class: classe, style } = Astro.props
 const image = portraits?.length ? undefined : imageBanniere(imageName ?? '')
 
-// Une variante WebP par largeur, pour chaque portrait ; le script choisit
+// Une variante WebP par largeur, pour chaque portrait ; le script choisit.
+// Qualité 85 plutôt que le défaut de sharp (80) : en plein écran, la peau, les
+// barbes et les cheveux bouclés se lissaient. Les sources (2400 px, WebP 92,
+// tirées des JPEG originaux) doivent rester peu compressées : une source déjà
+// très compressée, recompressée ici, donne le même flou.
+const QUALITE_PORTRAITS = 85
 const variantes = portraits?.length
   ? await Promise.all(
       portraits.map(async (p) => {
-        const rendu = await getImage({ src: p.image, widths: largeursPour(p.image), sizes: '100vw', format: 'webp' })
+        const rendu = await getImage({ src: p.image, widths: largeursPour(p.image), sizes: '100vw', format: 'webp', quality: QUALITE_PORTRAITS })
         return { src: rendu.src, srcset: rendu.srcSet.attribute, titre: p.titre, nom: p.nom, fonction: p.fonction, cadrage: p.cadrage, cadrageHorizontal: p.cadrageHorizontal, decalageMobile: p.decalageMobile }
       }),
     )
