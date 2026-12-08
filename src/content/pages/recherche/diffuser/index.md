@@ -51,11 +51,11 @@ En raison des licences avec les éditeurs, les bibliothèques obtiennent des rab
 
 ::bouton[Trouver une revue avec rabais]{lien="https://search.scifree.se/umontreal"}
 
-#### Financement pour la publication de monographies en libre accès
+#### Financement pour la publication d’ouvrages scientifiques en libre accès
 
-Depuis 2021, les bibliothèques offrent un programme de financement pour la publication de monographies savantes en accès libre par des auteurs et autrices UdeM.
+Depuis 2021, les bibliothèques offrent un programme de financement pour la publication d’ouvrages scientifiques en accès libre par des auteurs et autrices UdeM.
   
-::bouton[Voir le programme de financement de monographies]{lien="/recherche/diffuser/financement-monographie/"}
+::bouton[Voir le programme de financement d’ouvrages scientifiques]{lien="/recherche/diffuser/financement-monographie/"}
 
 ### Soutien à l’édition savante
 
