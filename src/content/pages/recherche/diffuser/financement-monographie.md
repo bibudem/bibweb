@@ -1,5 +1,5 @@
 ---
-title: Financement de monographies savantes d’auteurs et d’autrices UdeM
+title: Financement d’ouvrages scientifiques d’auteurs et d’autrices UdeM
 crumbLabel: Financement de monographies
 superHero:
   imageName: diffuser
