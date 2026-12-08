@@ -90,7 +90,7 @@ Contactez votre bibliothécaire disciplinaire pour en discuter.
 
 ::bouton[Contacter mon bibliothécaire disciplinaire]{lien="/nous-joindre/notre-equipe/"}
 
-#### Diffusion de bibliographies avec Kerko
+#### Diffusion de bibliographies
 
 Les bibliothèques de l’UdeM proposent un service d’accompagnement pour la création et la diffusion en ligne de bibliographies grâce à une interface conviviale et interrogeable à l’aide de l’application web Kerko. 
 
