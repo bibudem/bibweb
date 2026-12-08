@@ -1,11 +1,11 @@
 ---
-title: Bibliographies créées à l’UdeM et diffusées sur Kerko
-crumbLabel: Bibliographies sur Kerko
+title: Bibliographies créées et diffusées à l’UdeM
+crumbLabel: Bibliographies diffusées
 superHero:
   imageName: diffuser
   title: Amplifier l’impact de vos recherches
 ---
-## Bibliographies créées à l’UdeM et diffusées sur Kerko
+## Bibliographies créées et diffusées à l’UdeM
 
 Découvrez un répertoire évolutif de :nombre-liens bibliographies thématiques créées par la communauté de l’Université de Montréal avec le soutien des bibliothèques de l’UdeM.
 
