@@ -1,13 +1,17 @@
 ---
 title: ILL Service for External Libraries
-lang: en
 crumbLabel: ILL Service
 secondaryNav:
   order: 2
 superHero:
   imageName: obtenir-mezzanine
   title: Getting documents
+lang: en
 ---
+
+<h4><span style="color:red;">Service closure for the holiday period</span></h4>
+
+Service will be suspended from December 23, 2026, to January 4, 2027. Only copy requests will be processed on December 21 and 22, 2026. Regular service will resume on January 5, 2027.
 
 ## ILL Service for External Libraries
 
