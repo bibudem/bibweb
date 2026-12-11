@@ -7,9 +7,9 @@ superHero:
   imageName: obtenir-mezzanine
   title: Obtenir un document
 ---
-#### Fermeture du service pour la période des Fêtes
+**Fermeture du service pour la période des Fêtes**
 
-**Le service sera suspendu du 23 décembre 2026 au 4 janvier 2027. Seules les demandes de copies seront traitées les 21 et 22 décembre 2026. Le service reprendra normalement le 5 janvier 2027.**
+Le service sera suspendu du 23 décembre 2026 au 4 janvier 2027. Seules les demandes de copies seront traitées les 21 et 22 décembre 2026. Le service reprendra normalement le 5 janvier 2027.
 
 ## Prêts aux institutions externes
 
