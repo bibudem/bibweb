@@ -12,7 +12,7 @@ import type { Lieu } from './lieux'
 import { sansAccents } from '../../lib/texte.mjs'
 import { lienTelephone } from '../../lib/telephone.mjs'
 
-const HORAIRES_API = 'https://api.bib.umontreal.ca/horaires'
+const HORAIRES_API = 'https://api2.bib.umontreal.ca/horaires'
 
 const FUSEAU = 'America/Montreal'
 const FERME_BIENTOT_MIN = 30
