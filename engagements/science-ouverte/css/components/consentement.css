@@ -1,0 +1,17 @@
+/* ---------- Consentement aux statistiques (composant Harmonium <bib-consentement>) ----------
+   Habillage seulement : le texte légal, le témoin et le chargement de Google Tag Manager
+   et de Clarity viennent du composant. Au-dessus de la barre de sections mobile (z-index 45). */
+@layer components {
+  bib-consentement {
+    --bib-consentement-fond: var(--surface);
+    --bib-consentement-texte: var(--ink);
+    --bib-consentement-bordure: var(--line);
+    --bib-consentement-bouton-fond: light-dark(var(--udem-bleu-fonce), var(--udem-bleu));
+    --bib-consentement-bouton-texte: var(--on-blue);
+    --bib-consentement-bouton-survol: light-dark(var(--udem-bleu), #0a66c2);
+    --bib-consentement-rayon: 0 14px 0 14px;
+    --bib-consentement-z-index: 60;
+    --bib-consentement-ombre: 0 12px 32px -14px rgba(11, 17, 58, 0.45);
+    --bib-consentement-voile: var(--udem-bleu-fonce);
+  }
+}
