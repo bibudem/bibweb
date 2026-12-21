@@ -175,7 +175,7 @@ export const lieux: Lieu[] = [
       {
         label: "Bureau de référence",
         phone: "514 343-6111, poste 45160",
-        email: "refepcaml@bib.umontreal.ca"
+        email: "laval@bib.umontreal.ca"
       }
     ],
     spaces: [
