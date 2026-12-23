@@ -1,6 +1,16 @@
 {
   "personnes": [
     {
+      "telephone": "514 343-6111, poste 4314",
+      "courriel": "florian.alatorre@umontreal.ca",
+      "prenom": "Florian",
+      "bibliotheques": [
+        "Bibliothèque de droit"
+      ],
+      "nom": "Alatorre",
+      "fonction": "Bibliothécaire disciplinaire"
+    },
+    {
       "disciplines": [
         "Ophtalmologie",
         "optométrie",
