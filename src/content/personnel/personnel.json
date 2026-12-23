@@ -1268,6 +1268,16 @@
       "photo": "yacine-mansar.webp"
     },
     {
+      "telephone": "514 343-6111, poste 2741",
+      "courriel": "roxanne.marcil@umontreal.ca",
+      "prenom": "Roxanne",
+      "bibliotheques": [
+        "Bibliothèque d’aménagement"
+      ],
+      "nom": "Marcil",
+      "fonction": "Bibliothécaire disciplinaire"
+    },
+    {
       "prenom": "Vanessa",
       "nom": "Martin",
       "fonction": "Technicien(ne) en coordination du travail de bureau",
