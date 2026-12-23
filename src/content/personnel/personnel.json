@@ -1,6 +1,16 @@
 {
   "personnes": [
     {
+      "telephone": "514 343-6111, poste 4314",
+      "courriel": "florian.alatorre@umontreal.ca",
+      "prenom": "Florian",
+      "bibliotheques": [
+        "Bibliothèque de droit"
+      ],
+      "nom": "Alatorre",
+      "fonction": "Bibliothécaire disciplinaire"
+    },
+    {
       "disciplines": [
         "Ophtalmologie",
         "optométrie",
@@ -1266,6 +1276,16 @@
       "telephone": "514 343-6111, poste 17306",
       "courriel": "yacine.mansar@umontreal.ca",
       "photo": "yacine-mansar.webp"
+    },
+    {
+      "telephone": "514 343-6111, poste 2741",
+      "courriel": "roxanne.marcil@umontreal.ca",
+      "prenom": "Roxanne",
+      "bibliotheques": [
+        "Bibliothèque d’aménagement"
+      ],
+      "nom": "Marcil",
+      "fonction": "Bibliothécaire disciplinaire"
     },
     {
       "prenom": "Vanessa",
