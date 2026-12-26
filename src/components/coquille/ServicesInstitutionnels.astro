@@ -1,7 +1,9 @@
 ---
 /*
  * Web components institutionnels, chargés depuis la bibliothèque commune
- * bibudem/ui (comme HtmlHead.jsx et PageTemplate.jsx de coquille-web).
+ * bibudem/ui (comme HtmlHead.jsx et PageTemplate.jsx de coquille-web), sauf
+ * <bib-avis> : il vient de harmonium (paquet npm, version fixée dans
+ * package.json), comme dans studio, et est publié avec le site (?url).
  *
  * - position « haut » : <udem-urgence>, puis <bib-avis> pour les pages de
  *   niveau 0 et 1, au-dessus de l'en-tête et pleine largeur.
@@ -24,6 +26,7 @@
  * leur arrivée, sans retenir les autres. Rien ne dépend de leur ordre : les
  * composants se définissent eux-mêmes (Retroaction attend whenDefined).
  */
+import avis from 'harmonium/dist/bib-avis.min.js?url'
 import Consentement from './Consentement.astro'
 import { CDN_BIBUDEM, SRI_BIBUDEM } from '@/lib/site'
 
@@ -58,7 +61,7 @@ const AVIS_FICTIF = '<strong>EXERCICE</strong> – Avis fictif des bibliothèque
   position === 'haut' && (
     <>
       <script is:inline type="module" async src={`${CDN}/udem-urgence.min.js`} integrity={SRI_BIBUDEM['udem-urgence.min.js']} crossorigin="anonymous"></script>
-      {niveau < 2 && <script is:inline type="module" async src={`${CDN}/bib-avis.min.js`} integrity={SRI_BIBUDEM['bib-avis.min.js']} crossorigin="anonymous"></script>}
+      {niveau < 2 && <script is:inline type="module" async src={avis}></script>}
       <udem-urgence class="bandeau-institutionnel"></udem-urgence>
       <script>
         import { corrigerUrgence } from '@/lib/correctif-urgence'
@@ -94,7 +97,7 @@ const AVIS_FICTIF = '<strong>EXERCICE</strong> – Avis fictif des bibliothèque
 {
   position === 'avis' && niveau >= 2 && (
     <>
-      <script is:inline type="module" async src={`${CDN}/bib-avis.min.js`} integrity={SRI_BIBUDEM['bib-avis.min.js']} crossorigin="anonymous"></script>
+      <script is:inline type="module" async src={avis}></script>
       <bib-avis bouton-fermer class="avis-contenu"></bib-avis>
       {import.meta.env.DEV && (
         <script is:inline define:vars={{ AVIS_FICTIF }}>
