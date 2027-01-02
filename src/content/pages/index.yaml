@@ -91,7 +91,7 @@ sections:
   - type: cartes-sections
     cartes:
       - fond: bleu10
-        titre: Des espaces pour chaque moment
+        titre: Trouver un espace pour étudier
         texte: "Le réseau, c’est 14 bibliothèques, chacune avec sa personnalité. Choisissez votre espace selon vos besoins du jour : horaires étendus, accès autonome, création numérique, cabine silencieuse, salon de détente…"
         image: ./images/espaces-alveoles.webp
         bouton:
