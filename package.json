@@ -32,6 +32,7 @@
     "@sindresorhus/slugify": "^3.0.1",
     "astro": "^7.4.1",
     "github-slugger": "^2.0.0",
+    "harmonium": "github:bibudem/harmonium#v1.2.1",
     "leaflet": "^1.9.4",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-mdx": "^3.0.0",
